@@ -1,7 +1,5 @@
 Welcome to the starter-dev wiki!
 
-
-# starter-dev
 ## Contributing
 
 Step 1 : Pre-requisities
