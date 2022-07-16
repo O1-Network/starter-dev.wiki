@@ -5,7 +5,7 @@ Some diagrams for designing and building the Starter User Interface
 ## Dev Environment
 This describes the basic structure of our distributed development environment.
 
-<img width="3936" alt="Starter App - Development Mode" src="https://user-images.githubusercontent.com/104542408/174113737-e2b00edb-d4c3-451e-943d-46a8a0712394.png">
+<img width="5696" alt="Starter App - Architecture" src="https://user-images.githubusercontent.com/104542408/179327034-dd75b089-6587-4584-b7e8-9f4d3aca6f67.png">
 
 
 ***
